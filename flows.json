@@ -1,1 +1,63 @@
-[]
+[
+    {
+        "id": "d9b8976cfcbb1b40",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "02bc92eb49befb5c",
+        "type": "tab",
+        "label": "Flujo 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "675183b2cc6007ae",
+        "type": "inject",
+        "z": "d9b8976cfcbb1b40",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "HOLA UPSE",
+        "payload": "",
+        "payloadType": "date",
+        "x": 370,
+        "y": 680,
+        "wires": [
+            [
+                "8e5420e12d2b233c"
+            ]
+        ]
+    },
+    {
+        "id": "8e5420e12d2b233c",
+        "type": "debug",
+        "z": "d9b8976cfcbb1b40",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 660,
+        "wires": []
+    }
+]
